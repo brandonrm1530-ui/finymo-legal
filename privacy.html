@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finymo — Política de Privacidad / Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #F0F2F5; color: #1A1A2E; }
+    header { background: #071410; padding: 40px 24px 60px; text-align: center; position: relative; overflow: hidden; }
+    header svg { position: absolute; bottom: 0; left: 0; width: 100%; }
+    .brand { font-size: 36px; font-weight: 800; color: #fff; }
+    .brand span { color: #00B37E; }
+    .tagline { color: rgba(255,255,255,0.6); font-size: 14px; margin-top: 6px; }
+    .lang-toggle { display: flex; justify-content: center; gap: 12px; margin: 32px auto 0; }
+    .lang-btn { padding: 8px 24px; border-radius: 20px; border: 1.5px solid #00B37E; background: transparent; color: #00B37E; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    .lang-btn.active { background: #00B37E; color: #fff; }
+    .container { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+    .card { background: #fff; border-radius: 16px; padding: 32px; margin-bottom: 24px; border: 0.5px solid #E2E4E8; }
+    h1 { font-size: 24px; color: #1A1A2E; margin-bottom: 8px; }
+    .date { font-size: 13px; color: #A0AEC0; margin-bottom: 24px; }
+    h2 { font-size: 16px; color: #00B37E; margin: 24px 0 10px; font-weight: 700; }
+    p { font-size: 14px; line-height: 1.8; color: #4A5568; margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { font-size: 14px; line-height: 1.8; color: #4A5568; margin-bottom: 4px; }
+    a { color: #00B37E; text-decoration: none; }
+    .contact-box { background: #E6F7F1; border-radius: 12px; padding: 16px; border-left: 4px solid #00B37E; margin-top: 16px; }
+    .contact-box p { margin: 0; color: #1A1A2E; font-weight: 500; }
+    footer { text-align: center; color: #A0AEC0; font-size: 12px; padding: 24px; }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">fin<span>y</span>mo</div>
+  <div class="tagline">Loan Manager</div>
+  <svg viewBox="0 0 390 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="height:48px;">
+    <path d="M0,5.6 C117,0 136.5,22.4 214.5,19.6 C331.5,0 351,16.8 390,11.2 L390,48 L0,48 Z" fill="rgba(0,100,70,0.32)"/>
+    <path d="M0,17.9 C46.8,6.2 136.5,30.8 214.5,19.6 C280.8,10.1 343.2,28 390,17.9 L390,48 L0,48 Z" fill="rgba(0,160,110,0.25)"/>
+    <path d="M0,28 C0,19.6 148.2,38.1 226.2,26.9 C292.5,17.9 351,34.7 390,28 L390,48 L0,48 Z" fill="rgba(0,212,148,0.20)"/>
+  </svg>
+</header>
+
+<div style="display:flex;justify-content:center;gap:12px;margin:32px 24px 0;">
+  <button class="lang-btn active" onclick="setLang('es')">Español</button>
+  <button class="lang-btn" onclick="setLang('en')">English</button>
+</div>
+
+<div class="container">
+
+  <!-- ── ESPAÑOL ── -->
+  <div data-lang="es" class="active">
+    <div class="card">
+      <h1>Política de Privacidad</h1>
+      <p class="date">Última actualización: 2 de junio de 2026</p>
+
+      <p>Finymo ("la aplicación", "nosotros") es una herramienta de gestión de préstamos personales e informales. No somos una entidad financiera regulada. Esta política describe cómo recopilamos, usamos y protegemos tu información.</p>
+
+      <h2>1. Información que recopilamos</h2>
+      <ul>
+        <li><strong>Datos de cuenta:</strong> correo electrónico y contraseña para autenticación</li>
+        <li><strong>Datos de clientes:</strong> nombre, número de documento, teléfono, correo electrónico (ingresados por el usuario)</li>
+        <li><strong>Datos de préstamos:</strong> capital, tasas de interés, fechas, historial de pagos</li>
+        <li><strong>Datos del dispositivo:</strong> almacenados localmente en tu dispositivo</li>
+      </ul>
+
+      <h2>2. Cómo usamos tu información</h2>
+      <ul>
+        <li>Para autenticarte y mantener tu sesión activa</li>
+        <li>Para sincronizar tus datos en la nube (solo si activas esta función)</li>
+        <li>Para generar reportes y recibos en PDF</li>
+        <li>Para enviarte notificaciones de vencimientos (solo si las activas)</li>
+      </ul>
+
+      <h2>3. Almacenamiento de datos</h2>
+      <p>Tus datos se almacenan de dos formas:</p>
+      <ul>
+        <li><strong>Local:</strong> en tu dispositivo mediante almacenamiento seguro</li>
+        <li><strong>Nube:</strong> en Supabase (https://supabase.com) solo si activas la sincronización. Supabase cumple con estándares de seguridad SOC 2 Type 2</li>
+      </ul>
+
+      <h2>4. Compartir información</h2>
+      <p>No vendemos, alquilamos ni compartimos tu información personal con terceros, excepto:</p>
+      <ul>
+        <li>Supabase: proveedor de base de datos en la nube</li>
+        <li>Google: proveedor de autenticación OAuth (si usas "Continuar con Google")</li>
+      </ul>
+
+      <h2>5. Seguridad</h2>
+      <p>Implementamos medidas de seguridad incluyendo Row Level Security (RLS) en nuestra base de datos, lo que garantiza que cada usuario solo puede acceder a sus propios datos.</p>
+
+      <h2>6. Tus derechos</h2>
+      <ul>
+        <li>Acceder a tus datos en cualquier momento desde la app</li>
+        <li>Eliminar todos tus datos desde Ajustes → Borrar todos los datos</li>
+        <li>Solicitar la eliminación de tu cuenta contactándonos</li>
+      </ul>
+
+      <h2>7. Menores de edad</h2>
+      <p>Finymo no está dirigida a menores de 18 años. No recopilamos intencionalmente información de menores.</p>
+
+      <h2>8. Cambios a esta política</h2>
+      <p>Notificaremos cualquier cambio significativo a través de la aplicación. El uso continuado de Finymo constituye aceptación de la política actualizada.</p>
+
+      <h2>9. Contacto</h2>
+      <div class="contact-box">
+        <p>📧 appfinymo@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h1>Términos de Uso</h1>
+      <p class="date">Última actualización: 2 de junio de 2026</p>
+
+      <h2>1. Aceptación</h2>
+      <p>Al usar Finymo aceptas estos términos. Si no estás de acuerdo, no uses la aplicación.</p>
+
+      <h2>2. Descripción del servicio</h2>
+      <p>Finymo es una herramienta de gestión y registro de préstamos personales informales. <strong>No somos una entidad financiera, banco, ni prestamista.</strong> No intermediamos, facilitamos ni garantizamos préstamos entre usuarios.</p>
+
+      <h2>3. Uso permitido</h2>
+      <ul>
+        <li>Registrar y gestionar préstamos personales propios</li>
+        <li>Generar reportes y recibos para uso personal</li>
+        <li>Administrar información de tus clientes o deudores</li>
+      </ul>
+
+      <h2>4. Uso prohibido</h2>
+      <ul>
+        <li>Usar la app para actividades ilegales o fraudulentas</li>
+        <li>Registrar información falsa o de terceros sin consentimiento</li>
+        <li>Intentar acceder a datos de otros usuarios</li>
+      </ul>
+
+      <h2>5. Responsabilidad</h2>
+      <p>Finymo es una herramienta de registro. El usuario es responsable de cumplir con las leyes aplicables en su jurisdicción respecto al préstamo de dinero.</p>
+
+      <h2>6. Disponibilidad</h2>
+      <p>Nos esforzamos por mantener el servicio disponible pero no garantizamos disponibilidad ininterrumpida.</p>
+
+      <h2>7. Contacto</h2>
+      <div class="contact-box">
+        <p>📧 appfinymo@gmail.com</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── ENGLISH ── -->
+  <div data-lang="en">
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="date">Last updated: June 2, 2026</p>
+
+      <p>Finymo ("the app", "we") is a personal and informal loan management tool. We are not a regulated financial institution. This policy describes how we collect, use, and protect your information.</p>
+
+      <h2>1. Information we collect</h2>
+      <ul>
+        <li><strong>Account data:</strong> email address and password for authentication</li>
+        <li><strong>Client data:</strong> name, ID number, phone, email (entered by the user)</li>
+        <li><strong>Loan data:</strong> capital, interest rates, dates, payment history</li>
+        <li><strong>Device data:</strong> stored locally on your device</li>
+      </ul>
+
+      <h2>2. How we use your information</h2>
+      <ul>
+        <li>To authenticate you and maintain your active session</li>
+        <li>To sync your data to the cloud (only if you enable this feature)</li>
+        <li>To generate PDF reports and receipts</li>
+        <li>To send you payment due notifications (only if you enable them)</li>
+      </ul>
+
+      <h2>3. Data storage</h2>
+      <p>Your data is stored in two ways:</p>
+      <ul>
+        <li><strong>Local:</strong> on your device using secure storage</li>
+        <li><strong>Cloud:</strong> on Supabase (https://supabase.com) only if you enable sync. Supabase is SOC 2 Type 2 certified</li>
+      </ul>
+
+      <h2>4. Information sharing</h2>
+      <p>We do not sell, rent, or share your personal information with third parties, except:</p>
+      <ul>
+        <li>Supabase: cloud database provider</li>
+        <li>Google: OAuth authentication provider (if you use "Continue with Google")</li>
+      </ul>
+
+      <h2>5. Security</h2>
+      <p>We implement security measures including Row Level Security (RLS) in our database, ensuring each user can only access their own data.</p>
+
+      <h2>6. Your rights</h2>
+      <ul>
+        <li>Access your data at any time from the app</li>
+        <li>Delete all your data from Settings → Delete all data</li>
+        <li>Request account deletion by contacting us</li>
+      </ul>
+
+      <h2>7. Minors</h2>
+      <p>Finymo is not directed at users under 18 years of age. We do not intentionally collect information from minors.</p>
+
+      <h2>8. Changes to this policy</h2>
+      <p>We will notify you of any significant changes through the application. Continued use of Finymo constitutes acceptance of the updated policy.</p>
+
+      <h2>9. Contact</h2>
+      <div class="contact-box">
+        <p>📧 appfinymo@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h1>Terms of Use</h1>
+      <p class="date">Last updated: June 2, 2026</p>
+
+      <h2>1. Acceptance</h2>
+      <p>By using Finymo you agree to these terms. If you disagree, do not use the application.</p>
+
+      <h2>2. Service description</h2>
+      <p>Finymo is a personal informal loan management and tracking tool. <strong>We are not a financial institution, bank, or lender.</strong> We do not intermediate, facilitate, or guarantee loans between users.</p>
+
+      <h2>3. Permitted use</h2>
+      <ul>
+        <li>Record and manage your own personal loans</li>
+        <li>Generate reports and receipts for personal use</li>
+        <li>Manage information about your clients or debtors</li>
+      </ul>
+
+      <h2>4. Prohibited use</h2>
+      <ul>
+        <li>Using the app for illegal or fraudulent activities</li>
+        <li>Registering false information or third-party data without consent</li>
+        <li>Attempting to access other users' data</li>
+      </ul>
+
+      <h2>5. Liability</h2>
+      <p>Finymo is a record-keeping tool. The user is responsible for complying with applicable laws in their jurisdiction regarding money lending.</p>
+
+      <h2>6. Availability</h2>
+      <p>We strive to keep the service available but do not guarantee uninterrupted availability.</p>
+
+      <h2>7. Contact</h2>
+      <div class="contact-box">
+        <p>📧 appfinymo@gmail.com</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Finymo — Loan Manager</p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+      el.classList.toggle('active', el.dataset.lang === lang);
+    });
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent.toLowerCase().includes(lang === 'es' ? 'español' : 'english'));
+    });
+  }
+</script>
+
+</body>
+</html>
