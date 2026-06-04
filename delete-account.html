@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finymo — Eliminar cuenta / Delete Account</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #F0F2F5; color: #1A1A2E; }
+    header { background: #071410; padding: 40px 24px 60px; text-align: center; position: relative; overflow: hidden; }
+    header svg { position: absolute; bottom: 0; left: 0; width: 100%; }
+    .brand { font-size: 36px; font-weight: 800; color: #fff; }
+    .brand span { color: #00B37E; }
+    .tagline { color: rgba(255,255,255,0.6); font-size: 14px; margin-top: 6px; }
+    .lang-btn { padding: 8px 24px; border-radius: 20px; border: 1.5px solid #00B37E; background: transparent; color: #00B37E; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    .lang-btn.active { background: #00B37E; color: #fff; }
+    .container { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+    .card { background: #fff; border-radius: 16px; padding: 32px; margin-bottom: 24px; border: 0.5px solid #E2E4E8; }
+    h1 { font-size: 24px; color: #1A1A2E; margin-bottom: 8px; }
+    .date { font-size: 13px; color: #A0AEC0; margin-bottom: 24px; }
+    h2 { font-size: 16px; color: #00B37E; margin: 24px 0 10px; font-weight: 700; }
+    p { font-size: 14px; line-height: 1.8; color: #4A5568; margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { font-size: 14px; line-height: 1.8; color: #4A5568; margin-bottom: 4px; }
+    a { color: #00B37E; text-decoration: none; }
+    .contact-box { background: #E6F7F1; border-radius: 12px; padding: 16px; border-left: 4px solid #00B37E; margin-top: 16px; }
+    .contact-box p { margin: 0; color: #1A1A2E; font-weight: 500; }
+    .warning-box { background: #FEF3C7; border-radius: 12px; padding: 16px; border-left: 4px solid #F59E0B; margin: 16px 0; }
+    .warning-box p { margin: 0; color: #92400E; font-size: 13px; }
+    .steps { counter-reset: step; }
+    .step { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 16px; }
+    .step-num { min-width: 32px; height: 32px; border-radius: 50%; background: #00B37E; color: #fff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .step-text { font-size: 14px; line-height: 1.8; color: #4A5568; padding-top: 4px; }
+    footer { text-align: center; color: #A0AEC0; font-size: 12px; padding: 24px; }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">fin<span>y</span>mo</div>
+  <div class="tagline">Loan Manager</div>
+  <svg viewBox="0 0 390 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="height:48px;">
+    <path d="M0,5.6 C117,0 136.5,22.4 214.5,19.6 C331.5,0 351,16.8 390,11.2 L390,48 L0,48 Z" fill="rgba(0,100,70,0.32)"/>
+    <path d="M0,17.9 C46.8,6.2 136.5,30.8 214.5,19.6 C280.8,10.1 343.2,28 390,17.9 L390,48 L0,48 Z" fill="rgba(0,160,110,0.25)"/>
+    <path d="M0,28 C0,19.6 148.2,38.1 226.2,26.9 C292.5,17.9 351,34.7 390,28 L390,48 L0,48 Z" fill="rgba(0,212,148,0.20)"/>
+  </svg>
+</header>
+
+<div style="display:flex;justify-content:center;gap:12px;margin:32px 24px 0;">
+  <button class="lang-btn active" onclick="setLang('es')">Español</button>
+  <button class="lang-btn" onclick="setLang('en')">English</button>
+</div>
+
+<div class="container">
+
+  <!-- ── ESPAÑOL ── -->
+  <div data-lang="es" class="active">
+    <div class="card">
+      <h1>Eliminar cuenta</h1>
+      <p class="date">Última actualización: 4 de junio de 2026</p>
+
+      <p>En Finymo respetamos tu derecho a controlar tus datos. Puedes solicitar la eliminación de tu cuenta y todos los datos asociados en cualquier momento.</p>
+
+      <h2>Opción 1 — Desde la app (inmediato)</h2>
+      <p>Puedes eliminar todos tus datos locales directamente desde la aplicación:</p>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><div class="step-text">Abre Finymo e inicia sesión</div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-text">Abre el menú lateral (ícono de perfil)</div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-text">Ve a <strong>Ajustes → Borrar todos los datos</strong></div></div>
+        <div class="step"><div class="step-num">4</div><div class="step-text">Confirma la acción</div></div>
+      </div>
+
+      <h2>Opción 2 — Solicitud por correo</h2>
+      <p>Para eliminar completamente tu cuenta y todos los datos asociados en nuestros servidores, envíanos un correo con los siguientes datos:</p>
+      <ul>
+        <li><strong>Asunto:</strong> Eliminar cuenta Finymo</li>
+        <li><strong>Correo registrado</strong> en tu cuenta de Finymo</li>
+        <li><strong>Motivo</strong> (opcional)</li>
+      </ul>
+      <div class="contact-box">
+        <p>📧 <a href="mailto:appfinymo@gmail.com?subject=Eliminar cuenta Finymo">appfinymo@gmail.com</a></p>
+      </div>
+      <p style="margin-top:12px;">Procesaremos tu solicitud en un plazo máximo de <strong>7 días hábiles</strong>.</p>
+
+      <h2>¿Qué datos se eliminan?</h2>
+      <ul>
+        <li>Tu cuenta de autenticación (correo y contraseña)</li>
+        <li>Tu perfil de usuario</li>
+        <li>Todos tus clientes registrados</li>
+        <li>Todos tus préstamos e historial de pagos</li>
+        <li>Datos de sincronización en la nube</li>
+      </ul>
+
+      <div class="warning-box">
+        <p>⚠️ Esta acción es irreversible. Una vez eliminada tu cuenta, no podremos recuperar ningún dato.</p>
+      </div>
+
+      <h2>Datos que pueden conservarse</h2>
+      <p>Podemos conservar ciertos datos por obligaciones legales o de seguridad por un período de hasta <strong>30 días</strong> después de tu solicitud, tras los cuales serán eliminados permanentemente.</p>
+    </div>
+  </div>
+
+  <!-- ── ENGLISH ── -->
+  <div data-lang="en">
+    <div class="card">
+      <h1>Delete Account</h1>
+      <p class="date">Last updated: June 4, 2026</p>
+
+      <p>At Finymo we respect your right to control your data. You can request the deletion of your account and all associated data at any time.</p>
+
+      <h2>Option 1 — From the app (immediate)</h2>
+      <p>You can delete all your local data directly from the application:</p>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><div class="step-text">Open Finymo and sign in</div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-text">Open the side menu (profile icon)</div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-text">Go to <strong>Settings → Delete all data</strong></div></div>
+        <div class="step"><div class="step-num">4</div><div class="step-text">Confirm the action</div></div>
+      </div>
+
+      <h2>Option 2 — Email request</h2>
+      <p>To completely delete your account and all associated data from our servers, send us an email with the following information:</p>
+      <ul>
+        <li><strong>Subject:</strong> Delete Finymo account</li>
+        <li><strong>Email address</strong> registered in your Finymo account</li>
+        <li><strong>Reason</strong> (optional)</li>
+      </ul>
+      <div class="contact-box">
+        <p>📧 <a href="mailto:appfinymo@gmail.com?subject=Delete Finymo account">appfinymo@gmail.com</a></div>
+      </div>
+      <p style="margin-top:12px;">We will process your request within a maximum of <strong>7 business days</strong>.</p>
+
+      <h2>What data is deleted?</h2>
+      <ul>
+        <li>Your authentication account (email and password)</li>
+        <li>Your user profile</li>
+        <li>All your registered clients</li>
+        <li>All your loans and payment history</li>
+        <li>Cloud sync data</li>
+      </ul>
+
+      <div class="warning-box">
+        <p>⚠️ This action is irreversible. Once your account is deleted, we cannot recover any data.</p>
+      </div>
+
+      <h2>Data that may be retained</h2>
+      <p>We may retain certain data for legal or security obligations for a period of up to <strong>30 days</strong> after your request, after which it will be permanently deleted.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Finymo — Loan Manager</p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+      el.classList.toggle('active', el.dataset.lang === lang);
+    });
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent.toLowerCase().includes(lang === 'es' ? 'español' : 'english'));
+    });
+  }
+</script>
+
+</body>
+</html>
